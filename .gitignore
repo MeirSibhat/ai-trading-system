@@ -1,0 +1,7 @@
+.env
+**/venv/
+**/__pycache__/
+*.pyc
+.DS_Store
+frontend/react-app/node_modules/
+frontend/react-app/build/
